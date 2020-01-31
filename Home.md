@@ -1,20 +1,18 @@
 Welcome to the LifeCycleAnalysis_Toolkit wiki!
 
+This page will provide an overview of LCA concepts and best practices.
 
+### THE BASICS
 
 _**Life Cycle Assessment (LCA)**_ is a methodology used to quantify environmental impacts of a product or process over its lifetime using biophysical indicators such as Global Warming Potential, Eutrophication Potential, Ozone Depletion Potential, Smog Formation Potential, Acidification Potential, etc.
 
 _**embodied carbon**_ is usually used as shorthand for the Global Warming Potential impacts associated with sourcing and extracting building materials, manufacturing, construction, demolition, maintenance and end-of-life processes
-
-### THE BASICS
 
 **What units are used for embodied carbon?**
 Embodied carbon is used as shorthand for Global Warming Potential (GWP). GWP is measured in carbon dioxide equivalents (kgCO2e). This unit converts all emissions that contribute to global warming, such as CH4, into CO2e by multiplying by their relative strength in producing warming. 
 
 **What is biogenic carbon?**
 Biogenic carbon is the process of carbon sequestration that takes place during the growth phase of bio-based materials, and is usually assigned during the cradle-to-gate impacts. Some LCAs account for these processes, others do not. If carbon sequestration is accounted for, it is best practice to account for the amount of this carbon that is released at end-of-life. 
-
-
 
 **How can we reduce the embodied impacts of buildings?**
 * Reuse existing buildings (foundations, structural system)
@@ -32,7 +30,7 @@ Biogenic carbon is the process of carbon sequestration that takes place during t
 * Minimize impact of specific products
 * compare product-specific EPDs
 
-### BEST PRACTICES in LCA
+### BEST PRACTICES
 
 **Functional Unit**
 The functional unit describes the unit of analysis of the assessment and the functional parameters held constant between options to ensure an apples-to-apples comparison. Describe whether the options are equivalent in relevant metrics like duration, fire-rating, structural, acoustic or thermal performance. For example, a comparison of enclosure systems should have an equivalent U-value. 
