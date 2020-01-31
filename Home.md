@@ -14,7 +14,7 @@ Embodied carbon is usually used as shorthand for the Global Warming Potential im
 Embodied carbon is used as shorthand for Global Warming Potential (GWP). GWP is measured in carbon dioxide equivalents (kgCO2e). This unit converts all emissions that contribute to global warming, such as CH4, into CO2e by multiplying by their relative strength in producing warming. 
 
 **What is this LCA good for?**<br />
-LCA is most useful for _relative_, rather than absolute, comparisons. Ideally the analysis can be used for comparing design options, making material selections, and setting design priorities.
+LCA is most useful for _relative_, rather than _absolute_, comparisons. Ideally the analysis can be used for comparing design options, making material selections, and setting design priorities.
 
 **What is biogenic carbon?**<br />
 Biogenic carbon is the process of carbon sequestration that takes place during the growth phase of bio-based materials, and is usually assigned during the cradle-to-gate impacts. Some LCAs account for these processes, others do not. If carbon sequestration is accounted for, it is best practice to account for the amount of this carbon that is released at end-of-life. 
