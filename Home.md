@@ -1,4 +1,4 @@
-Welcome to the LifeCycleAnalysis_Toolkit wiki!
+Welcome to the LifeCycleAssessment_Toolkit wiki!
 
 This page will provide an overview of LCA concepts and best practices.
 
