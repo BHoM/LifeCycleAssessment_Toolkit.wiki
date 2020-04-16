@@ -22,3 +22,20 @@ LCA is most useful for _relative_, rather than _absolute_, comparisons. Ideally 
 **What is biogenic carbon?**<br />
 Biogenic carbon is the process of carbon sequestration that takes place during the growth phase of bio-based materials, and is usually assigned during the cradle-to-gate impacts. Some LCAs account for these processes, others do not. If carbon sequestration is accounted for, it is best practice to account for the amount of this carbon that is released at end-of-life. 
 
+**How can we reduce the embodied impacts of buildings?**
+1. Reuse existing buildings (foundations, structural system)
+2. Minimize new building area by optimizing program
+3. Consider low carbon structural systems: 
+
+    * CLT as floor slabs
+    * Glulam as beams, columns
+    * Rammed earth or bio-based bricks instead of concrete
+    * light guage metal instead of structural steel
+4. Deploy lower-carbon materials: 
+
+    * increase fly ash or slag content in concrete
+    * use FSC-certified wood
+    * increase recycled/salvaged content
+    * Optimize structural system (sizing of elements)
+    * Minimize impact of specific products
+    * compare product-specific EPDs
