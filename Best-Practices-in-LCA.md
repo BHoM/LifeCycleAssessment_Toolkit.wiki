@@ -1,4 +1,4 @@
-### BEST PRACTICES in LCA
+The following points describe best practices in performing LCA.
 
 **Functional Unit**<br />
 The functional unit describes the unit of analysis of the assessment and the functional parameters held constant between options to ensure an apples-to-apples comparison. Describe whether the options are equivalent in relevant metrics like duration, fire-rating, structural, acoustic or thermal performance. For example, a comparison of enclosure systems should have an equivalent U-value. 
