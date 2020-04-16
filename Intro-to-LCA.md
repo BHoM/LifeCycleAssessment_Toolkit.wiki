@@ -9,7 +9,6 @@ This page will provide an overview of LCA concepts.
 
 LCA is a methodology used to quantify environmental impacts of a product or process over its lifetime using biophysical indicators such as Global Warming Potential, Eutrophication Potential, Ozone Depletion Potential, Smog Formation Potential, Acidification Potential, etc.
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/LCA_Processes.png)
-![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/LCA%20Scope-forweb-01.png)
 
 **Embodied Carbon** <br />
 Embodied carbon is usually used as shorthand for the Global Warming Potential impacts associated with sourcing and extracting building materials, manufacturing, construction, demolition, maintenance and end-of-life processes
