@@ -8,6 +8,7 @@
 [**Accessing Datasets**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Accessing-Datasets)  
 [**Applying Material Fragments**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Applying-Data-to-Geometry)  
 [**Compile your LCA**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Collate-your-LCA)  
+[**Evaluation Methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods)  
 [**Glossary of Terms**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Glossary-of-Terms)  
 
 - _LifeCycleAssessment oM_:    
