@@ -3,9 +3,4 @@
 - [**Introduction to the BHoM**](https://github.com/BHoM/documentation/wiki)
 
 - _LifeCycleAssessment oM_:    
-[**Introduction**](LifeCycleAssessment_oM)  
-[**Geometrical Objects**](Environment_oM---Geometrical)  
-[**Material Objects**](Environment_oM---Material-Properties)   
-
-- _Physical oM_:      
-[**Constructions**](Physical_oM---Constructions)   
+[**Introduction**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment_oM)
