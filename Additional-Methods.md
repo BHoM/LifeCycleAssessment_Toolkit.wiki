@@ -1,0 +1,4 @@
+* IsValid
+* GetFragmentQuantityType
+* GetFragmentDensityValue
+...
