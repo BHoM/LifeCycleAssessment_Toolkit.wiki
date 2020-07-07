@@ -1,4 +1,4 @@
-### LCA Data Hierarchy
+## LCA Data Hierarchy
 
 To best understand the LifeCycleAssessment_Toolkit functionality, we will first discuss the four main principles that constitute the hierarchy of the LCA tools. Each of these principles contribute to the overall goal of producing an **accurate representation** and **evaluation** of any particular assessment. Evaluation methods within the toolkit will only operate within the framework identified throughout this page. So please familiarise yourself with the following concepts.  
 
@@ -9,13 +9,13 @@ To best understand the LifeCycleAssessment_Toolkit functionality, we will first 
 * **Materials** - These are Environmental Product Declaration Objects as MaterialFragments that can be quickly applied to any object via any LCA dataset included within the toolkit. 
 * **Datasets** - Because reliable datasets provide legitimacy and reliability to any LCA, each EPD MaterialFragment is supplied from a reliable EPD source.  
 
-### Example Workflow
+## Example Workflow
 
 A typical application of the LifeCycleAssessment_Toolkit should look like the following diagram. An LCA is comprised of various scope objects and their relevant objects as building elements. Each of these building elements should then contain their respective EPD MaterialFragment for later evaluation. 
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/LCADiagram-01.png)  
 
-### Applying a Material Fragment
+## Applying a Material Fragment
 
 Now that we know the basic concepts of the LifeCycleAssessment_Toolkit, let's apply our first EPD MaterialFragment to an object! 
 
