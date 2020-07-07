@@ -17,4 +17,4 @@ The following three databases can be accessed using the LCA-toolkit.
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/DatasetsCQD.gif)  
 
-_{add description about which BHoM object must be used to access a database and add an image of what it looks like}_
+For more detailed information on how to apply material data to any of your objects, please check out [Applying Data to Geometry.](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Applying-Data-to-Geometry) 
