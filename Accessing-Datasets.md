@@ -12,6 +12,8 @@ The following three databases can be accessed using the LCA-toolkit.
 
 <Insert ICE GIF here>
 
-Carbon Query Database 
+**Carbon Query Database** is a database of Environmental Product Declarations produced on both a category/sector basis and by manufacturers for stages A1-A3 for embodied carbon (GWP). We access this data in BHoM through our Carbon Query Database Adapter, which allows you to search all of the EPDs within EC3 either by the "NameLike" input, the "PlantName" input, or by its individual ID (which you can find at the end of your URL when searching through EC3). This "Pull" will produce EnvironmentalProductDeclaration objects.
+
+<Insert CQD GIF here>
 
 _{add description about which BHoM object must be used to access a database and add an image of what it looks like}_
