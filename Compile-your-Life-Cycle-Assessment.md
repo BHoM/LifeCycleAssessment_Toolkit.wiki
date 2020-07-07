@@ -16,6 +16,9 @@ The ```ProjectLifeCycleAssessment``` object propmts the user to supply as many r
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/ScopeObjects.PNG)  
 
+### Scope Objects and descriptions
+_Although these objects have been defined, please feel free to submit an issue to revise if needed_
+
 ### StructuresScope
 * Slabs
 * CoreWalls
