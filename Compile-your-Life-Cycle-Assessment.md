@@ -59,3 +59,6 @@ _Although these objects have been defined, please feel free to submit an issue t
 Now that your ```ProjectLifeCycleAssessment``` object is now full of objects with matching EPD MaterialFragment data, you are ready to evaluate your LCA and record your results. 
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/ProjectLifeCycleAssessment.PNG) 
+
+* [Evaluate Methods](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods)
+* [Database Management](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Database-creation-and-baseline-studies)
