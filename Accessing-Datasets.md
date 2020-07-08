@@ -1,7 +1,7 @@
 # LifeCycleAssessment_Toolkit Datasets
 
 The following three databases can currently be accessed using the LCA-toolkit.   
-_If the dataset you're looking for is not represented, then please submit an issue/question to see if it can be added!_
+_If the dataset you're looking for is not represented, then please submit an [issue/question] (https://github.com/BHoM/LifeCycleAssessment_Toolkit/issues) to see if it can be added!_
 
 1. [Quartz](https://quartzproject.org/)
 2. [Inventory of Carbon and Energy (ICE)](https://www.circularecology.com/embodied-energy-and-carbon-footprint-database.html#.XpjCsMhKiUk)
