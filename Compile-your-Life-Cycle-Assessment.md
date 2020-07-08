@@ -12,7 +12,7 @@ The ```LifeCycleAssessmentScope``` object contains a key properties which help t
 
 ## Additional Scope Objects
 
-The ```ProjectLifeCycleAssessment``` object propmts the user to supply as many relevant discipline-specific scope objects. Although the ```ProjectLifeCycleAssessment``` will function with only a single scope object and/or building element, it is recommended that you seek to supply as many relevant objects as possible prior to finalising your LCA. 
+The ```ProjectLifeCycleAssessment``` object prompts the user to supply as many relevant discipline-specific scope objects. Although the ```ProjectLifeCycleAssessment``` will function with only a single scope object and/or building element, it is recommended that you seek to supply as many relevant objects as possible prior to finalising your LCA. 
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/ScopeObjects.PNG)  
 
