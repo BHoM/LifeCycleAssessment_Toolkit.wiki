@@ -28,3 +28,9 @@ This method calls the appropriate ```EvaluateScope``` method per scope within th
 The evaluation methods provide warnings and messages to inform the user of any potential errors and suggestions toward providing a more holistic LCA result. Warnings can occur at each level of the respective evaluation method. 
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/ErrorHandling.gif)  
+
+## Processing Results
+
+After compiling your ```ProjectLifeCycleAssessment```, you are ready to process your results. 
+
+* [Understanding Results](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Database-creation-and-baseline-studies)
