@@ -53,7 +53,7 @@ _Design guidance_<br />
     * CLT as floor slabs
     * Glulam as beams, columns
     * Rammed earth or bio-based bricks instead of concrete
-    * light guage metal instead of structural steel
+    * light gauge metal instead of structural steel
 4. Deploy lower-carbon materials: 
     * increase fly ash or slag content in concrete
     * use FSC-certified wood
