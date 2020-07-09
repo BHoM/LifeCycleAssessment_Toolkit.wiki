@@ -25,5 +25,5 @@ In this example, we take a single Bar (created with a single line in rhino) then
 
 Now that you have an object with an EPD, you are ready to either **Evaluate** it or compile a complete **Project Life Cycle Assessment**. 
 
-* [Compile your Life Cycle Assessment](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Collate-your-LCA)
+* [Compile your Life Cycle Assessment](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Compile-your-Life-Cycle-Assessment)
 * [Evaluate your object](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods)
