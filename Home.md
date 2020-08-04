@@ -1,10 +1,8 @@
 Welcome to the LifeCycleAssessment_Toolkit wiki!<br />
 _This page will provide an overview of LCA concepts._
 
-
-
 **Life Cycle Assessment (LCA)**<br />
-LCA is a Whole Life Carbon (WLC) modelling methodology used to quantify carbon emissions (Embodied & Operational) and other environmental impacts of a product or process through specific life cycle stages using biophysical indicators such as Global Warming Potential, Eutrophication Potential, Ozone Depletion Potential, Smog Formation Potential, Acidification Potential, etc. 
+LCA is a modelling methodology used to quantify carbon emissions (Embodied & Operational) and other environmental impacts of a product or process through specific life cycle stages using biophysical indicators such as Global Warming Potential, Eutrophication Potential, Ozone Depletion Potential, Smog Formation Potential, Acidification Potential, etc. 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/LCA_Processes.png)
 
 _Assessment Scope_<br />
@@ -13,7 +11,7 @@ _//Diagram Whole Life Carbon BS EN 15978 Modular Reporting Structure_
 
 _Environmental Product Declaration (EPD)_<br />
 An EPD is a third-party verified document typically prepared by a manufacturer which contains data about the impact of a product or process. Most EPDs only cover the cradle-to-gate stages material extraction [A1], transportation to plant [A2], and manufacturing [A3] because these are the stages within the manufacturer's purview. There is a lack of data on embodied carbon impacts for the maintenance [B2], repair [B3], refurbishment [B4-B5] and end-of-life [C1-C4] stages, and usually these impacts are estimated by using datasets beyond EPDs.
-``
+
 **FAQ**<br />
 _What units are used for embodied carbon?_<br />
 Embodied carbon is used as shorthand for Global Warming Potential (GWP). GWP is measured in carbon dioxide equivalents (kgCO2e). This unit converts all emissions that contribute to global warming, such as CH4, into CO2e by multiplying by their relative strength in producing warming. 
