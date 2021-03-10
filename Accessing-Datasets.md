@@ -7,21 +7,27 @@ _If the dataset you're looking for is not represented, then please submit an [is
 2. [Inventory of Carbon and Energy (ICE)](https://www.circularecology.com/embodied-energy-and-carbon-footprint-database.html#.XpjCsMhKiUk)
 3. [Carbon Query Database](https://api-ui.cqd.io/)
 
-## Quartz Database
+# Quartz Database
 
 **Quartz** Project has created Common Product LCA Data which includes Global Warming Potential, Ozone Depletion Potential, Primary Energy Demand, Acidification Potential, Eutrophication Potential, and Smog Formation Potential for cradle to gate (A1-A3) and end of life. We access this data in BHoM through a Dataset object, which has assimilated the data into an EnvironmentalProductDeclaration object.
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/DatasetsLCAQuartz.gif)  
 
-## The Inventory of Carbon and Energy Database
+# The Inventory of Carbon and Energy Database
 
 **ICE** Database is an amalgam of product data from international sources that has been tailored for the UK. Its data is inclusive of embodied carbon figures for hundreds of products, categorised by their material categories: concrete, steel, glass, aluminum, etc. We access this data in BHoM through a Dataset object, which has assimilated the data into an EnvironmentalProductDeclaration object (embodied carbon can be found under the Global Warming Potential property).
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/DatasetsLCAICE.gif)  
 
-## Carbon Query Database
+# Carbon Query Database (EC3)
 
+## Dynamic Datasets (Recommended)
 **Carbon Query Database** is a database of Environmental Product Declarations produced on both a category/sector basis and by manufacturers for stages A1-A3 for embodied carbon (GWP). We access this data in BHoM through our Carbon Query Database Adapter, which allows you to search all of the EPDs within EC3 either by the "NameLike" input, the "PlantName" input, or by its individual ID (which you can find at the end of your URL when searching through EC3). This "Pull" will produce EnvironmentalProductDeclaration objects. For more specific information, please visit the [CarbonQueryDatabase_Toolkit.](https://github.com/BHoM/CarbonQueryDatabase_Toolkit/wiki)
+
+## Static Datasets
+**Please Note:** There are static datasets available for use if you prefer. BHoM version 4.1 Beta will have updated EC3 datasets which reflect a curated list of commonly used EPDs for structural projects. If you are using an earlier version of the BHoM and would like updated datasets, please visit this [link](https://github.com/BHoM/LifeCycleAssessment_Toolkit/tree/master/DataSets/LifeCycleAssessment/EC3) and download the dataset .JSON files. You will then need to simply paste these files within your ProgramData folder at this location `C:\ProgramData\BHoM\Datasets` (drive location will depend on your installation settings).
+
+_Please note this is provided for guidance purposes only as it is up to you, the user to determine the most relevant EPDs to use._
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/DatasetsCQD.gif)  
 
