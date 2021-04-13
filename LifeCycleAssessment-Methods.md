@@ -3,6 +3,8 @@ These are all the methods with corresponding descriptions and inputs/outputs in 
 ### BenchmarkVariance
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 Calculates the percentage change of kgCO2 between a proposed, user-created building and a baseline building based on a defined building type.
 
 </summary>
@@ -38,6 +40,8 @@ ____
 ### AcidificationPotential
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 Calculates the AcidificationPotential of a BHoM Object based on a Mass-based QuantityType Environmental Product Declaration dataset.
 
 </summary>
@@ -67,6 +71,8 @@ ____
 ### OzoneDepletionPotential
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 Calculates the OzoneDepletionPotential of a BHoM Object based on a Mass-based QuantityType Environmental Product Declaration dataset.
 
 </summary>
@@ -96,6 +102,8 @@ ____
 ### EutrophicationPotential
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 Calculates the EutrophicationPotential of a BHoM Object based on a Mass-based QuantityType Environmental Product Declaration dataset.
 
 </summary>
@@ -125,6 +133,8 @@ ____
 ### DepletionOfAbioticResourcesFossilFuels
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 Calculates the DepletionOfAbioticResourcesFossilFuels of a BHoM Object based on a Mass-based QuantityType Environmental Product Declaration dataset.
 
 </summary>
@@ -154,6 +164,8 @@ ____
 ### DepletionOfAbioticResources
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 Calculates the DepletionOfAbioticResources of a BHoM Object based on a Mass-based QuantityType Environmental Product Declaration dataset.
 
 </summary>
@@ -183,6 +195,8 @@ ____
 ### GlobalWarmingPotential
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 Calculates the GlobalWarmingPotential of a BHoM Object based on a Mass-based QuantityType Environmental Product Declaration dataset.
 
 </summary>
@@ -212,6 +226,8 @@ ____
 ### PhotochemicalOzoneCreationPotential
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 Calculates the PhotochemicalOzoneCreationPotential of a BHoM Object based on a Mass-based QuantityType Environmental Product Declaration dataset.
 
 </summary>
@@ -241,6 +257,8 @@ ____
 ### EvaluateLifeCycleAssessment
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 This method calls the appropriate compute method per object within a Life Cycle Assessment.
 
 </summary>
@@ -275,6 +293,8 @@ ____
 ### EvaluateLifeCycleAssessmentScope
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 This method calls the appropriate compute method per object within the StructuresScope and returns results.
 
 </summary>
@@ -308,6 +328,8 @@ ____
 ### EvaluateLifeCycleAssessmentScope
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 This method calls the appropriate compute method per object within the FoundationsScope and returns results.
 
 </summary>
@@ -341,6 +363,8 @@ ____
 ### EvaluateLifeCycleAssessmentScope
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 This method calls the appropriate compute method per object within the EnclosuresScope and returns results.
 
 </summary>
@@ -374,6 +398,8 @@ ____
 ### EvaluateLifeCycleAssessmentScope
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 This method calls the appropriate compute method per object within the MEPScope and returns results.
 
 </summary>
@@ -407,6 +433,8 @@ ____
 ### EvaluateLifeCycleAssessmentScope
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 This method calls the appropriate compute method per object within the TenantImprovementScope and returns results.
 
 </summary>
@@ -440,6 +468,8 @@ ____
 ### EvaluateReferenceValue
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 This is a simple calculation method for EPD QuantityTypes that are not yet fully supported. 
 This calculation is performed by multiplying the reference value by the selected field metric found within the EPD, divided by the QuantityTypeValue. 
 This method relies upon user input and is therefore at the discretion of the user to verify all results.
@@ -478,6 +508,8 @@ ____
 ### EvaluateEnvironmentalProductDeclaration
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Compute</i>
+
 This method calculates the results of any selected metric within an Environmental Product Declaration. For example for an EPD of QuantityType Volume, results will reflect the objects volume * EPD Field metric.
 
 </summary>
@@ -516,6 +548,8 @@ ____
 ### GetElementEpd
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query the Environmental Product Declarations from any IElementM with a MaterialComposition composed of IEPD materials.
 
 </summary>
@@ -542,6 +576,8 @@ ____
 ### GetQuantityType
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query the QuantityType values from any IElementM object's MaterialComposition.
 
 </summary>
@@ -567,6 +603,8 @@ ____
 ### GetQuantityTypeValue
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query the QuantityTypeValue from any Environmental Product Declaration MaterialFragmment.
 
 </summary>
@@ -588,6 +626,8 @@ ____
 ### GetQuantityTypeValue
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query the QuantityTypeValue from any object with a valid construction with Environmental Product Declaration MaterialFragmments.
 
 </summary>
@@ -616,6 +656,8 @@ ____
 ### GetQuantityTypeValue
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query the QuantityTypeValue from any object with a valid construction.
 
 </summary>
@@ -639,6 +681,8 @@ ____
 ### MaterialEndOfLifeTreatment
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Returns End of Life processing information contained within an EPD dataset.
 
 </summary>
@@ -660,6 +704,8 @@ ____
 ### GetFragmentDensity
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query an Environmental Product Declaration MaterialFragment to return it's Density property value.
 
 </summary>
@@ -681,6 +727,8 @@ ____
 ### GetFragmentQuantityType
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query the QuantityType value from any IEnvironmentalProductDeclarationData object.
 
 </summary>
@@ -711,6 +759,8 @@ ____
 ### IsValid
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query a StructuresScope object to see if it contains any data.
 
 </summary>
@@ -732,6 +782,8 @@ ____
 ### IsValid
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query a FoundationsScope object to see if it contains any data.
 
 </summary>
@@ -753,6 +805,8 @@ ____
 ### IsValid
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query a EnclosuresScope object to see if it contains any data.
 
 </summary>
@@ -774,6 +828,8 @@ ____
 ### IsValid
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query a MEPScope object to see if it contains any data.
 
 </summary>
@@ -795,6 +851,8 @@ ____
 ### IsValid
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query a TenantImprovementScope object to see if it contains any data.
 
 </summary>
@@ -816,6 +874,8 @@ ____
 ### EnvironmentalProductDeclaration
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 
 </summary>
 
@@ -845,6 +905,8 @@ ____
 ### GetEvaluationValue
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Return a sum of all Material Fragment values from a specified EnvironmentalProductDeclarationField within any EPD object.
 
 </summary>
@@ -878,6 +940,8 @@ ____
 ### GetEvaluationValue
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Returns the Environmental Impact metric value for the specified field input from the Environmental Product Declaration found within the MaterialComposition of an object.
 
 </summary>
@@ -918,6 +982,8 @@ ____
 ### GetEvaluationValue
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Returns the Environmental Impact metric value for the specified field input from the Environmental Product Declaration found within a construction.
 
 </summary>
@@ -953,6 +1019,8 @@ ____
 ### ProjectLifeCycleAssessmentResult
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query the standard project results from a complete ProjectLifeCycleAssessment evaluation for pushing to datasets.
 
 </summary>
@@ -975,6 +1043,8 @@ ____
 ### TotalGlobalWarmingPotential
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Query</i>
+
 Query the total global warming potential, or GWP from any LifeCycleAssessmentElementResult data. This is typically evaluated by kgCO2e or kg of Carbon Dioxide equivalent.
 
 </summary>
@@ -995,6 +1065,8 @@ ____
 ### ToBuildingBenchmarkingData
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Convert</i>
+
 
 </summary>
 
@@ -1012,6 +1084,8 @@ ____
 ### ToHealthProductDeclarationData
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Convert</i>
+
 
 </summary>
 
@@ -1029,6 +1103,8 @@ ____
 ### ToEnvironmentalProductDeclarationData
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Convert</i>
+
 
 </summary>
 
@@ -1046,6 +1122,8 @@ ____
 ### ToSectorEnvironmentalProductDeclarationData
 <details>
 <summary>
+<i>BH.Engine.LifeCycleAssessment.Convert</i>
+
 
 </summary>
 
@@ -1063,6 +1141,8 @@ ____
 ### LifeCycleAssessmentScope
 <details>
 <summary>
+<i>BH.oM.LifeCycleAssessment.LifeCycleAssessmentScope</i>
+
 Creates a Duct object. Material that flows through this Duct can be established at the system level.
 
 </summary>
