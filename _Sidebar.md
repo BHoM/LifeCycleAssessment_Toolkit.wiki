@@ -10,7 +10,7 @@
 [**Compile your LCA**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Compile-your-Life-Cycle-Assessment)  
 [**Evaluation Methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods)  
 [**LCA Database and Baselines**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Database-creation-and-baseline-studies)  
-[**Glossary of Terms**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Glossary-of-Terms) 
+[**Glossary of Terms**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Glossary-of-Terms)   
 [**Descriptions of all methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/LifeCycleAssessment-Methods)
 
 - _LifeCycleAssessment oM_:    
