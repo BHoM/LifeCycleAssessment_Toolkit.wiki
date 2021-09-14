@@ -16,5 +16,5 @@
 [**Descriptions of all methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/LifeCycleAssessment-Methods)
 
 - _LifeCycleAssessment oM_:    
-[**Introduction**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment_oM)
+[**Introduction**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment_oM)    
 [**The EPD**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment-oM-:-The-EPD)  
