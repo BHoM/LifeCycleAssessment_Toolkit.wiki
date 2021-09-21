@@ -19,7 +19,7 @@ You'll notice a couple of things as we start. The core `EnvironmentalProductDecl
 
 **Now you give it a try!**
 
-**Excel more your speed? Let's give it a shot too! **
+**Excel more your speed? Let's give it a shot!**
 
 ![](https://github.com/BHoM/documentation/blob/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/Excel_Construct%20Custom%20EPD.gif)
 
