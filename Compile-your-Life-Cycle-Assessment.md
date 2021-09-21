@@ -1,6 +1,6 @@
 ## Set up your Project Life Cycle Assessment
 
-Setting up your project LCA is as easy as creating a ```ProjectLifeCycleAssessment``` object and supplying it with a few requirements. One of those requirements being the ```LifeCycleAssessmentScope```, which is the first Scope object we will cover in this section. 
+Setting up your project LCA is as easy as creating a ```ProjectLifeCycleAssessment``` object and supplying it with a few requirements. One of those requirements being the ```LifeCycleAssessmentScope```, which is the first Scope object we will cover in this section. Keep in mind that this set of instructions is for the sole purpose of helping you stay organized within your workflows. It is not a requirement to use Scope objects in order to evaluate any Environmental Metric of a given EPD. If you're looking for evaluation methods, skip ahead to the [Evaluation Methods section](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods).
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/ProjectLIfeCycleSetup.gif)  
 
