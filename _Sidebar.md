@@ -6,7 +6,7 @@
 [**Home**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki)  
 [**LCA Best Practice**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Best-Practices-in-LCA)  
 
-- _LifeCycleAssessment Toolkit_: 
+- _LifeCycleAssessment Toolkit_:    
 [**Toolkit Basics**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/toolkit-basics)     
 [**Accessing Datasets**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Accessing-Datasets)  
 [**Mapping EPDs to Objects**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Mapping-EPDs-to-Objects)    
