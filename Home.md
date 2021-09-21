@@ -1,4 +1,4 @@
-Welcome to the LifeCycleAssessment_Toolkit wiki!<br />
+### Welcome to the LifeCycleAssessment_Toolkit wiki!<br />
 _This page will provide an overview of LCA concepts._
 
 **Life Cycle Assessment (LCA)**<br />
