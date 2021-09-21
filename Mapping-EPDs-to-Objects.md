@@ -12,7 +12,7 @@ This hierarchy of object properties and values is what we will need to modify in
 
 ***
 
-**More interested in Excel? The same process can be followed in Excel! **
+**More interested in Excel? The same process can be followed in Excel!**
 
 ![](https://github.com/BHoM/documentation/blob/master/wiki/images/LifeCycleAssessment_Toolkit/Excel_Process.PNG)
 
