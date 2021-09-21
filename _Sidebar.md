@@ -2,7 +2,7 @@
 
 - [**Introduction to the BHoM**](https://github.com/BHoM/documentation/wiki)
 
-- _Life Cycle Assessment Overview_:    
+- _Life Cycle Assessment Practices_:    
 [**Home**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki)  
 [**LCA Best Practice**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Best-Practices-in-LCA)  
 
