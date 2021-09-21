@@ -14,16 +14,3 @@ To best understand the LifeCycleAssessment_Toolkit functionality, we will first 
 A typical application of the LifeCycleAssessment_Toolkit should look like the following diagram. An LCA is comprised of various scope objects and their relevant objects as building elements. Each of these building elements should then contain their respective EPD MaterialFragment for later evaluation. 
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/LCADiagram-01.png)  
-
-## Applying a Material Fragment
-
-Now that we know the basic concepts of the LifeCycleAssessment_Toolkit, let's apply our first EPD MaterialFragment to an object! 
-
-![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/AddMaterialFragment.gif)  
-
-In this example, we take a single Bar (created with a single line in rhino) then by pressing Ctrl+Shift+B and typing ```AddMaterialFragment``` we can then add our dataset. We use EC3 data here, but know there are several datasets for you to choose from depending on your project requirements! For more information on datasets, please read through the [summary here](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Accessing-Datasets).
-
-Now that you have an object with an EPD, you are ready to either **Evaluate** it or compile a complete **Project Life Cycle Assessment**. 
-
-* [Compile your Life Cycle Assessment](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Compile-your-Life-Cycle-Assessment)
-* [Evaluate your object](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods)
