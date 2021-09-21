@@ -23,4 +23,4 @@ You'll notice a couple of things as we start. The core `EnvironmentalProductDecl
 
 ![](https://github.com/BHoM/documentation/blob/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/Excel_Construct%20Custom%20EPD.gif)
 
-Now that you know the basics behind the creation of the EPD, you're ready to either [evaluate your object's metrics](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods) or [compile your LCA](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Compile-your-Life-Cycle-Assessment). 
+Now that you know the basics behind the creation of the EPD, you're ready to prepare your objects for evaluation by learning how to [map EPDs](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Mapping-EPDs-to-Objects). Then you can move forward to [evaluate your object's metrics](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods) or [compile your LCA](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Compile-your-Life-Cycle-Assessment). 
