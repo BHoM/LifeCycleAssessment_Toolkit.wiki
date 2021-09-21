@@ -14,3 +14,5 @@ To best understand the LifeCycleAssessment_Toolkit functionality, we will first 
 A typical application of the LifeCycleAssessment_Toolkit should look like the following diagram. An LCA is comprised of various scope objects and their relevant objects as building elements. Each of these building elements should then contain their respective EPD MaterialFragment for later evaluation. 
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/LCADiagram-01.png)  
+
+Workflows can be created as simply as gathering all of your BHoM objects by type and mapping EPDs to each type prior to evaluation. Look here when you're ready to learn how to [Map an EPD to an object](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Mapping-EPDs-to-Objects).
