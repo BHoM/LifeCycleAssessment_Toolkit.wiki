@@ -38,4 +38,4 @@ _Please note this is provided for guidance purposes only as it is up to you, the
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/DatasetsCQD.gif)  
 
-For more detailed information on how to apply material data to any of your objects, please check out [Applying Data to Geometry.](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Applying-Data-to-Geometry) 
+Next, let's take a closer look at the EPD object class structure to understand what these datasets actually consist of and how they can be used in our workflows. [The EPD]().
