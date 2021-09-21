@@ -1,15 +1,25 @@
 # LifeCycleAssessment_Toolkit EvaluateEPD Methods
 
 The LifeCycleAssessment_Toolkit is currently able to evaluate objects based on assigned MaterialFragment data through the following methods: 
-* Evaluate per Object
+* Evaluate EPD per Object
 * Evaluate per Scope
-* Evaluate per Life Cycle Assessment 
+* Evaluate per Project Life Cycle Assessment 
+
+Although there are three distinct methods created for the evaluation of objects and EPDs, it's important to highlight that they are each performing the same base operation. Let's break down the core method `EvaluateEnvironmentalProductDeclaration()` to gain additional insight: 
+
+The primary objective of the EvaluateEPD method is to recognise (and help you recognise) what _kind_ of EPD you are trying to evaluate, prior to providing any numbers. _Kind_ here, refers to the QuantityType set within the EPD itself. Since you could be working with numerous quantity types within your project's EPDs, we want to be clear about _how_ those EPDs are being evaluated. Therefore, the method itself simply calls the appropriate solver based on the QuantityType parameter value... i.e. if it's Area-based QuantityType, the private `EvaluateEnvironmentalProductDeclarationByArea()` method will be called automatically. This can be confirmed by the helpful user notes provided in certain UIs like grasshopper. 
 
 ## Evaluate per Object 
 
 This method represents the core functionality of the subsequent evaluation methods. It works by accessing the EPD MaterialFragment data within each object and calling the corresponding solver based on the EPD's ```QuantityType``` parameter value. Additionally you can utilise the specific methods for either Mass, Volume, or Area based calculations (```EvaluateEnvironmentalProductDeclarationByMass``` for example).
 
-![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/EvaluateObject.PNG)  
+![](https://github.com/BHoM/documentation/blob/master/wiki/images/LifeCycleAssessment_Toolkit/Evaluate%20EPD.PNG)
+
+A quick note about the inputs: 
+- `elementM`: This is an IElementM or any object that implements the interface and provides the required extension methods utilised in Matter-based calculations. More can found on IElementM [here](https://github.com/BHoM/documentation/wiki/IElement-required-extension-methods). For the most part, since the LCA toolkit is assessing physical materials as EPDs, the Physical object classes will be used here as IElementM. 
+- `phases`: You now have the option to select the phases you would like to assess. Previous versions of the toolkit did not take this into account as most datasets we provided were limited to only A1A2A3. 
+- `field`: This is where you select which type of environmental metric you would like to evaluate. This will default to GWP, but this is flexible based on what information you provide in your EPDs. 
+- `exactMatch`: This is an optional parameter if you would like to match the phase selection exactly or simply search for anything containing the appropriate phase letter (A1A2A3 with exact set to `true` will only evaluate EPDs with all of these phases, but with `false` here, the solver will find anything with A in the EPD phases).
 
 ## Evaluate per Scope
 
@@ -21,7 +31,7 @@ This method calls the appropriate ```EvaluatePerObject``` method (```Mass```, ``
 
 This method calls the appropriate ```EvaluateScope``` method per scope within the ```ProjectLifeCycleAssessment``` object. This method returns a results object which contains important information like total Global Warming Potential. 
 
-![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/EvaluateLCA.PNG)  
+![](https://github.com/BHoM/documentation/blob/master/wiki/images/LifeCycleAssessment_Toolkit/Evaluate%20Project%20LCA.PNG)
 
 ## Error Handling
 
