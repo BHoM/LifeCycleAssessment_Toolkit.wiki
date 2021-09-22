@@ -13,7 +13,7 @@ You'll notice a couple of things as we start. The core `EnvironmentalProductDecl
 - `EnvironmentalMetric`: This is really how the evaluations take place within the toolkit. The metrics themselves house the impact metrics, quantities, and phase information needed for assessment. 
 - `QuantityType`: There are several to choose from (mass, area, volume, length, and so on), but typically the EPD will only have one method by which the evaluation has been carried out. In the included datasets, these quantity types are hard-coded and if altered will significantly impact the overall evaluation. Be very careful to ensure that this property is correctly set. 
 - `QuantityTypeValue`: This is the standard of measure for any given EPD. This value is set to 1 by default as most EPDs are assessing 1 of any particular product. However, this value can change for things like flooring area for example, where the item evaluated could be a percentage of area. 
-- Name: Whatever you would like to call your EPD.
+- `Name`: Whatever you would like to call your EPD.
 
 ![](https://github.com/BHoM/documentation/blob/master/wiki/images/LifeCycleAssessment_Toolkit/TheEPDMaterialFragmentClass_Construct.PNG)
 
