@@ -10,7 +10,7 @@ The following datasets can currently be accessed using the LCA Toolkit by creati
 6. [National Highways](https://nationalhighways.co.uk/suppliers/design-standards-and-specifications/carbon-emissions-calculation-tool/)
 6. [Quartz](https://quartzproject.org/)
 
-_We are always excited to add more datasets to the toolkit so ff the dataset you're looking for is not represented, then please submit an [issue/question](https://github.com/BHoM/LifeCycleAssessment_Toolkit/issues) to see if it can be added!_
+_We are always excited to add more datasets to the toolkit so if the dataset you're looking for is not represented, then please submit an [issue/question](https://github.com/BHoM/LifeCycleAssessment_Toolkit/issues) to see if it can be added!_
 
 **Add image of dataset creation in GH**
 
