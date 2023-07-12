@@ -7,7 +7,7 @@ The following datasets can currently be accessed using the LCA Toolkit by creati
 3. [EPiC](https://melbourne.figshare.com/articles/book/EPiC_Database/10257728?file=26700482)
 4. [Inventory of Carbon and Energy (ICE)](https://www.circularecology.com/embodied-energy-and-carbon-footprint-database.html#.XpjCsMhKiUk)
 5. [Oekobaudat](https://www.oekobaudat.de/en.html)
-6. [National Highways] (https://nationalhighways.co.uk/suppliers/design-standards-and-specifications/carbon-emissions-calculation-tool/)
+6. [National Highways](https://nationalhighways.co.uk/suppliers/design-standards-and-specifications/carbon-emissions-calculation-tool/)
 6. [Quartz](https://quartzproject.org/)
 
 _We are always excited to add more datasets to the toolkit so ff the dataset you're looking for is not represented, then please submit an [issue/question](https://github.com/BHoM/LifeCycleAssessment_Toolkit/issues) to see if it can be added!_
