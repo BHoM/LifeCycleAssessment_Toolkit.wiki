@@ -1,14 +1,14 @@
 # LifeCycleAssessment_Toolkit Datasets
 
-The following databases can currently be accessed using the LCA-toolkit by creating a new `CreateData()` component in any available UI. Please keep in mind that although we go to great lengths to provide you with the best possible freely available LCA data, you are ultimately responsible for the results you acquire through the use of these tools and datasets. 
+The following datasets can currently be accessed using the LCA Toolkit by creating a new `CreateData()` component in any available UI. Please keep in mind that although we go to great lengths to provide you with the best possible freely available LCA data, you are ultimately responsible for the results you acquire through the use of these tools and datasets. 
 
-
-1. [Quartz](https://quartzproject.org/)
-2. [Inventory of Carbon and Energy (ICE)](https://www.circularecology.com/embodied-energy-and-carbon-footprint-database.html#.XpjCsMhKiUk)
-3. [Carbon Query Database or EC3](https://api-ui.cqd.io/)
-4. [Boverket](https://www.boverket.se/)
+1. [Boverket](https://www.boverket.se/)
+2. [Carbon Query Database or EC3](https://api-ui.cqd.io/)
+3. [EPiC](https://melbourne.figshare.com/articles/book/EPiC_Database/10257728?file=26700482)
+4. [Inventory of Carbon and Energy (ICE)](https://www.circularecology.com/embodied-energy-and-carbon-footprint-database.html#.XpjCsMhKiUk)
 5. [Oekobaudat](https://www.oekobaudat.de/en.html)
-6. [EPiC available only on protoype branch](https://melbourne.figshare.com/articles/book/EPiC_Database/10257728?file=26700482)
+6. [National Highways] (https://nationalhighways.co.uk/suppliers/design-standards-and-specifications/carbon-emissions-calculation-tool/)
+6. [Quartz](https://quartzproject.org/)
 
 _We are always excited to add more datasets to the toolkit so ff the dataset you're looking for is not represented, then please submit an [issue/question](https://github.com/BHoM/LifeCycleAssessment_Toolkit/issues) to see if it can be added!_
 
