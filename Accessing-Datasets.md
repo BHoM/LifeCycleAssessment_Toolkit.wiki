@@ -33,7 +33,11 @@ _We are always excited to add more datasets to the toolkit so if the dataset you
 **Carbon Query Database** is a database of Environmental Product Declarations produced on both a category/sector basis and by manufacturers for stages A1-A3 for embodied carbon (GWP). We access this data in BHoM through our Carbon Query Database Adapter, which allows you to search all of the EPDs within EC3 either by the "NameLike" input, the "PlantName" input, or by its individual ID (which you can find at the end of your URL when searching through EC3). This "Pull" will produce EnvironmentalProductDeclaration objects. For more specific information, please visit the [CarbonQueryDatabase_Toolkit.](https://github.com/BHoM/CarbonQueryDatabase_Toolkit/wiki)
 
 ### Static Datasets
-**Please Note:** There are static datasets available for use if you prefer. BHoM version 4.1 Beta will have updated EC3 datasets which reflect a curated list of commonly used EPDs for structural projects. If you are using an earlier version of the BHoM and would like updated datasets, please visit this [link](https://github.com/BHoM/LifeCycleAssessment_Toolkit/tree/master/DataSets/LifeCycleAssessment/EC3) and download the dataset .JSON files. You will then need to simply paste these files within your ProgramData folder at this location `C:\ProgramData\BHoM\Datasets` (drive location will depend on your installation settings).
+**Please Note:** There are static, amalgam datasets that have been curated by discipline groups that are available for use, including:
+1. EC3: curated datasets of environmental product declarations commonly used by structural engineers in the US
+2. Façade EU: curated datasets of environmental product declarations commonly used by façade engineers in Europe
+3. Façade US: curated datasets of environmental product declarations commonly used by façade engineers in the US
+4. MEP: curated datasets of environmental product declarations commonly used by MEP engineers around the globe
 
 _Please note this is provided for guidance purposes only as it is up to you, the user to determine the most relevant EPDs to use._
 
