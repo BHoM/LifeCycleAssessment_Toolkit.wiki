@@ -12,7 +12,8 @@ The following datasets can currently be accessed using the LCA Toolkit by creati
 
 _We are always excited to add more datasets to the toolkit so if the dataset you're looking for is not represented, then please submit an [issue/question](https://github.com/BHoM/LifeCycleAssessment_Toolkit/issues) to see if it can be added!_
 
-**Add image of dataset creation in GH**
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/c841a37d-0f9e-4210-a2f3-22320105e340)
+
 
 ## Quartz Database
 
