@@ -10,12 +10,10 @@ Let's first take a look at the Grasshopper canvas and how we would make a new EP
 
 You'll notice a couple of things as we start. The core `EnvironmentalProductDeclaration` object consists of 4 important input properties; Type, Environmental Metrics, Quantity Type and Name. In order to create an EPD, we need to provide all of this information. Starting at the top: 
 - `Type`: Your options are Product or Sector. Product EPDs are typically produced by manufacturers where sector EPDs are amalgam EPD-like values produced by organisations like NRMCA (National Ready Mix Concrete Association).
-- `EnvironmentalMetrics`: This is really how the evaluations take place within the toolkit. The metrics themselves house the impact metrics, quantities, and phase information needed for assessment. 
-
-All Environmental Metrics are based on EN-15804-A2 they include: 
-* * AbioticDepletionFossilResources
-* * AbioticDepletionMineralsAndMetals
-** Acidification
+- `EnvironmentalMetrics`: This is really how the evaluations take place within the toolkit. The metrics themselves house the impact metrics, quantities, and phase information needed for assessment. All Environmental Metrics are based on EN-15804-A2 they include: 
+  * AbioticDepletionFossilResources
+  * AbioticDepletionMineralsAndMetals
+  * Acidification
 ** ClimateChangeBiogenic
 ** ClimateChangeFossil
 ** ClimateChangeLandUse
