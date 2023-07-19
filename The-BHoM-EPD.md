@@ -10,7 +10,26 @@ Let's first take a look at the Grasshopper canvas and how we would make a new EP
 
 You'll notice a couple of things as we start. The core `EnvironmentalProductDeclaration` object consists of 4 important input properties; Type, Environmental Metrics, Quantity Type and Name. In order to create an EPD, we need to provide all of this information. Starting at the top: 
 - `Type`: Your options are Product or Sector. Product EPDs are typically produced by manufacturers where sector EPDs are amalgam EPD-like values produced by organisations like NRMCA (National Ready Mix Concrete Association).
-- `EnvironmentalMetrics`: This is really how the evaluations take place within the toolkit. The metrics themselves house the impact metrics, quantities, and phase information needed for assessment. All Environmental Metrics are based on EN-15804-A2 they include: AbioticDepletionFossilResources, AbioticDepletionMineralsAndMetals, Acidification, ClimateChangeBiogenic, ClimateChangeFossil, ClimateChangeLandUse, ClimateChangeTotal (previously GlobalWarmingPotential per EN-15804-A1), ClimateChangeTotalNoBiogenic, EutrophicationAquaticFreshwater, EutrophicationAquaticMarine, EutrophicationCML, EutrophicationTerrestrial, EutrophicationTRACI, OzoneDepletion, PhotochemicalOzoneCreationCML, PhotochemicalOzoneCreation, PhotochemicalOzoneCreationTRACI, WaterDeprivation.
+- `EnvironmentalMetrics`: This is really how the evaluations take place within the toolkit. The metrics themselves house the impact metrics, quantities, and phase information needed for assessment. All Environmental Metrics are based on EN-15804-A2 they include: 
+*AbioticDepletionFossilResources
+**AbioticDepletionMineralsAndMetals
+Acidification
+ClimateChangeBiogenic
+ClimateChangeFossil
+ClimateChangeLandUse
+ClimateChangeTotal (previously GlobalWarmingPotential per EN-15804-A1)
+ClimateChangeTotalNoBiogenic
+EutrophicationAquaticFreshwater
+EutrophicationAquaticMarine
+EutrophicationCML
+EutrophicationTerrestrial
+EutrophicationTRACI
+OzoneDepletion
+PhotochemicalOzoneCreationCML
+PhotochemicalOzoneCreation
+PhotochemicalOzoneCreationTRACI
+WaterDeprivation
+
 - `QuantityType`: There are several to choose from (mass, area, volume, length, etc.) Based on the origin of your EPD, you may need to convert the declared unit (QuantityType) to SI (e.g. meters rather than millimeters).
 - `Name`: The name of your Environmental Product Declaration
 
