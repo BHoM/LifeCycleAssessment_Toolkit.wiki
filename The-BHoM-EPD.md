@@ -42,6 +42,10 @@ We have also provided Environmental Metric options with combined A1-A3 stages:
 And finally, an Environmental Metric option with combined A1-A3, B1-B7 and C1-C4 stages (this structure is commonly used in PEPs):
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/a7ddb00c-f326-443c-9bae-36da5b303550)
 
+Additionally, you have the ability to add additional pertinent EPD information through a fragment object called "AdditionalEPDData"
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/7a8d3c9d-1158-4c78-833c-be8b92aedfbd)
+
+
 ## Evaluate any dataset by using Explode
 Say you wanted to simply use a dataset that already existed and you wanted to explore the different property values. Here's an example of how you can look through the data on any LCA dataset object. 
 
