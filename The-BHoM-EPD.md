@@ -14,21 +14,21 @@ You'll notice a couple of things as we start. The core `EnvironmentalProductDecl
   * AbioticDepletionFossilResources
   * AbioticDepletionMineralsAndMetals
   * Acidification
-** ClimateChangeBiogenic
-** ClimateChangeFossil
-** ClimateChangeLandUse
-** ClimateChangeTotal (previously GlobalWarmingPotential per EN-15804-A1)
-** ClimateChangeTotalNoBiogenic
-** EutrophicationAquaticFreshwater
-** EutrophicationAquaticMarine
-** EutrophicationCML
-** EutrophicationTerrestrial
-** EutrophicationTRACI
-** OzoneDepletion
-** PhotochemicalOzoneCreationCML
-** PhotochemicalOzoneCreation
-** PhotochemicalOzoneCreationTRACI
-** WaterDeprivation
+  * ClimateChangeBiogenic
+  * ClimateChangeFossil
+  * ClimateChangeLandUse
+  * ClimateChangeTotal (previously GlobalWarmingPotential per EN-15804-A1)
+  * ClimateChangeTotalNoBiogenic
+  * EutrophicationAquaticFreshwater
+  * EutrophicationAquaticMarine
+  * EutrophicationCML
+  * EutrophicationTerrestrial
+  * EutrophicationTRACI
+  * OzoneDepletion
+  * PhotochemicalOzoneCreationCML
+  * PhotochemicalOzoneCreation
+  * PhotochemicalOzoneCreationTRACI
+  * WaterDeprivation
 
 - `QuantityType`: There are several to choose from (mass, area, volume, length, etc.) Based on the origin of your EPD, you may need to convert the declared unit (QuantityType) to SI (e.g. meters rather than millimeters).
 - `Name`: The name of your Environmental Product Declaration
