@@ -6,7 +6,7 @@ In this section, we will look first at the creation of an EPD, all of the needed
 
 ## Create a New EPD    
 
-Let's first take a look at the Grasshopper canvas and how we would make a new EPD from scratch using BHoM components. Keep in mind that the BHoM UI is very minimal, so it is recommended that you rely on Intellisense when building these objects rather than searching for each individual item needed. This can be done by simply clicking and dragging the node's input and releasing to see available options. The tool will recommend all suitable matches for you.
+Let's take a look at the Grasshopper canvas and how we would make a new EPD from scratch using BHoM components. Keep in mind that the BHoM UI is very minimal, so it is recommended that you rely on Intellisense when building these objects rather than searching for each individual item needed. This can be done by simply clicking and dragging the node's input and releasing to see available options. The tool will recommend all suitable matches for you.
 
 You'll notice a couple of things as we start. The core `EnvironmentalProductDeclaration` object consists of 4 important input properties; Type, Environmental Metrics, Quantity Type and Name. In order to create an EPD, we need to provide all of this information. Starting at the top: 
 - `Type`: Your options are Product or Sector. Product EPDs are typically produced by manufacturers where sector EPDs are amalgam EPD-like values produced by organisations like NRMCA (National Ready Mix Concrete Association).
@@ -33,7 +33,13 @@ You'll notice a couple of things as we start. The core `EnvironmentalProductDecl
 - `QuantityType`: There are several to choose from (mass, area, volume, length, etc.) Based on the origin of your EPD, you may need to convert the declared unit (QuantityType) to SI (e.g. meters rather than millimeters).
 - `Name`: The name of your Environmental Product Declaration
 
-![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/d71736a4-59b5-426e-9cdf-063434cfbc79)
+This is an example of a typical Product EPD with individual LCA Phases:
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/66363cc8-d124-4622-aca7-391aa9102800)
+
+We have also provided Environmental Metric options with combined A1-A3 stages:
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/d6aefe1f-1f75-4bca-9a46-28d09b649407)
+
+
 
 **Now you give it a try!**
 
