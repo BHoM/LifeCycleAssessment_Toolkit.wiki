@@ -13,8 +13,8 @@ You'll notice a couple of things as we start. The core `EnvironmentalProductDecl
 - `EnvironmentalMetrics`: This is really how the evaluations take place within the toolkit. The metrics themselves house the impact metrics, quantities, and phase information needed for assessment. 
 
 All Environmental Metrics are based on EN-15804-A2 they include: 
-** AbioticDepletionFossilResources
-** AbioticDepletionMineralsAndMetals
+* * AbioticDepletionFossilResources
+* * AbioticDepletionMineralsAndMetals
 ** Acidification
 ** ClimateChangeBiogenic
 ** ClimateChangeFossil
