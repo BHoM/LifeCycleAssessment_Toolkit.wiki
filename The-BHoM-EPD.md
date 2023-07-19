@@ -6,14 +6,13 @@ In this section, we will look first at the creation of an EPD, all of the needed
 
 ## Create a New EPD    
 
-Let's first take a look at the Grasshopper canvas, and how we would make a new EPD from scratch using BHoM components. Keep in mind that the BHoM UI is very minimal, so it is recommended that you rely on Intellisense when building these objects rather than searching for each individual item needed. This can be done by simply clicking and dragging the node's input and releasing to see available options. The tool will recommend all suitable matches for you.
+Let's first take a look at the Grasshopper canvas and how we would make a new EPD from scratch using BHoM components. Keep in mind that the BHoM UI is very minimal, so it is recommended that you rely on Intellisense when building these objects rather than searching for each individual item needed. This can be done by simply clicking and dragging the node's input and releasing to see available options. The tool will recommend all suitable matches for you.
 
-You'll notice a couple of things as we start. The core `EnvironmentalProductDeclaration` object consists of 5 important input properties; Type, Environmental Metric, Quantity Type, Quantity Type Value, and Name. In order to create an EPD, we need to provide all of this information! Starting at the top: 
-- `Type`: Either product or sector, this will depend on how the EPD was created and the methods of calculation used. 
-- `EnvironmentalMetric`: This is really how the evaluations take place within the toolkit. The metrics themselves house the impact metrics, quantities, and phase information needed for assessment. 
-- `QuantityType`: There are several to choose from (mass, area, volume, length, and so on), but typically the EPD will only have one method by which the evaluation has been carried out. In the included datasets, these quantity types are hard-coded and if altered will significantly impact the overall evaluation. Be very careful to ensure that this property is correctly set. 
-- `QuantityTypeValue`: This is the standard of measure for any given EPD. This value is set to 1 by default as most EPDs are assessing 1 of any particular product. However, this value can change for things like flooring area for example, where the item evaluated could be a percentage of area. 
-- `Name`: Whatever you would like to call your EPD.
+You'll notice a couple of things as we start. The core `EnvironmentalProductDeclaration` object consists of 4 important input properties; Type, Environmental Metrics, Quantity Type and Name. In order to create an EPD, we need to provide all of this information. Starting at the top: 
+- `Type`: Your options are Product or Sector. Product EPDs are typically produced by manufacturers where sector EPDs are amalgam EPD-like values produced by organisations like NRMCA (National Ready Mix Concrete Association).
+- `EnvironmentalMetrics`: This is really how the evaluations take place within the toolkit. The metrics themselves house the impact metrics, quantities, and phase information needed for assessment. All Environmental Metrics are based on EN-15804-A2 they include: AbioticDepletionFossilResources, AbioticDepletionMineralsAndMetals, Acidification, ClimateChangeBiogenic, ClimateChangeFossil, ClimateChangeLandUse, ClimateChangeTotal (previously GlobalWarmingPotential per EN-15804-A1), ClimateChangeTotalNoBiogenic, EutrophicationAquaticFreshwater, EutrophicationAquaticMarine, EutrophicationCML, EutrophicationTerrestrial, EutrophicationTRACI, OzoneDepletion, PhotochemicalOzoneCreationCML, PhotochemicalOzoneCreation, PhotochemicalOzoneCreationTRACI, WaterDeprivation.
+- `QuantityType`: There are several to choose from (mass, area, volume, length, etc.) Based on the origin of your EPD, you may need to convert the declared unit (QuantityType) to SI (e.g. meters rather than millimeters).
+- `Name`: The name of your Environmental Product Declaration
 
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/d71736a4-59b5-426e-9cdf-063434cfbc79)
 
