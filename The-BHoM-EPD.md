@@ -39,13 +39,8 @@ This is an example of a typical Product EPD with individual LCA Phases:
 We have also provided Environmental Metric options with combined A1-A3 stages:
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/d6aefe1f-1f75-4bca-9a46-28d09b649407)
 
-
-
-**Now you give it a try!**
-
-**Excel more your speed? Let's give it a shot!**
-
-![](https://github.com/BHoM/documentation/blob/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/Excel_Construct%20Custom%20EPD.gif)
+And finally, an Environmental Metric option with combined A1-A3, B1-B7 and C1-C4 stages (this structure is commonly used in PEPs):
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/a7ddb00c-f326-443c-9bae-36da5b303550)
 
 ## Evaluate any dataset by using Explode
 Say you wanted to simply use a dataset that already existed and you wanted to explore the different property values. Here's an example of how you can look through the data on any LCA dataset object. 
