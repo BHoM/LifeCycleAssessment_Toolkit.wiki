@@ -1,4 +1,4 @@
-## Mapping an EPD to an object
+## Material Templates
 
 Now that we know the basic concepts of the LifeCycleAssessment_Toolkit, let's now map our first EPD MaterialFragment to an object! It will look something like this in grasshopper: 
 
