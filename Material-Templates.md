@@ -1,5 +1,13 @@
 ## Material Templates
 
+The Material Template is typically an Excel sheet where you assemble a series of `BHoM Material Objects` that consist of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could be assigned in Revit, or they can be assigned directly within your BHoM workflow.
+
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/d28bb9fb-677c-4f53-88d4-c2cb7446e641)
+
+You can imagine the way these materials would be assembled in Grasshopper, see an example here:
+
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/76a9db40-c012-4428-9d39-436a83a5bb88)
+
 Now that we know the basic concepts of the LifeCycleAssessment_Toolkit, let's now map our first EPD MaterialFragment to an object! It will look something like this in grasshopper: 
 
 ![](https://github.com/BHoM/documentation/blob/master/wiki/images/LifeCycleAssessment_Toolkit/SetProperty_Physical%20Objects.PNG)
