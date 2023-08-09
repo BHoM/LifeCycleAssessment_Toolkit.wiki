@@ -1,6 +1,6 @@
 The LifeCycleAssessment_Toolkit is best understood through a workflow diagram describing its inputs, processes and outputs. 
 
-![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/1e6a520c-d380-44a3-bbe1-421b8549cc1e)
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/a8737c4a-ce52-4e2c-9667-48cb1c599699)
 
 ## **Inputs**
 
@@ -10,10 +10,11 @@ The LifeCycleAssessment_Toolkit is best understood through a workflow diagram de
 
 ## **Processes**
 
-**Material Template:** The Material Template is typically an Excel sheet where you are able to assemble a BHoM material that consists of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could have been assigned in Revit, or they can be assigned directly within your BHoM workflow.
+**Material Template:** The Material Template is typically an Excel sheet where you are able to assemble a series of BHoM materials that consist of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could be assigned in Revit, or they can be assigned directly within your BHoM workflow.
 
-**Outputs:**
-**Environmental Results:** by object or material
+## **Outputs**
+
+**Environmental Results:** EnThe Material Template is typically an Excel sheet where you are able to assemble a series of BHoM materials that consist of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could be assigned in Revit, or they can be assigned directly within your BHoM workflow.
 
 ---------------
 Workflows can be created as simply as gathering all of your BHoM objects by type and mapping EPDs to each type prior to evaluation. Look here when you're ready to learn how to [Map an EPD to an object](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Mapping-EPDs-to-Objects).
