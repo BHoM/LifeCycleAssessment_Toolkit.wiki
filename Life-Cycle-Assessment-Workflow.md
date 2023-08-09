@@ -2,13 +2,13 @@ The LifeCycleAssessment_Toolkit is best understood through a workflow diagram de
 
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/1e6a520c-d380-44a3-bbe1-421b8549cc1e)
 
-## **Inputs:**
+## **Inputs**
 
 **Objects:** These are typically building elements created within a digital workspace (Revit, Rhino or Grasshopper), these objects can be from any model at any stage (see BHoM's many adapters for interoperability with different software platforms).
 
 **Environmental Product Declaration Datasets:** These are BHoM Datasets which are collections of Environmental Product Declarations that contain life-cycle environmental impact information related to your objects that come from various independently verified and registered documents and sources.
 
-## **Processes: **
+## **Processes**
 
 **Material Template:** The Material Template is typically an Excel sheet where you are able to assemble a BHoM material that consists of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could have been assigned in Revit, or they can be assigned directly within your BHoM workflow.
 
