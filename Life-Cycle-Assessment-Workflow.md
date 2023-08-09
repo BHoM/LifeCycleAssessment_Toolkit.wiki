@@ -1,7 +1,6 @@
 The LifeCycleAssessment_Toolkit is best understood through a workflow diagram describing its inputs, processes and outputs. 
 
-![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/a3a91bde-00c0-4155-908c-c941a30fcc53)
-
+![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/04bcca4a-73eb-4c50-b2c3-4299b4286467)
 
 ## **Inputs:**
 
