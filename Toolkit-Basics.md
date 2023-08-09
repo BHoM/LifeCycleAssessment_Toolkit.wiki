@@ -1,4 +1,4 @@
-## LCA Data Hierarchy
+## LCA Workflow
 
 The LifeCycleAssessment_Toolkit is best understood through a workflow diagram describing its inputs, processes and outputs. 
 
