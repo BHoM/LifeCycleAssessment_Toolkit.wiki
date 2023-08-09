@@ -10,7 +10,7 @@
 [**LCA Toolkit Workflow**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Life-Cycle-Assessment-Workflow)     
 [**Environmental Product Declarations**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/The-BHoM-EPD)  
 [**EPD Datasets**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Accessing-Datasets)  
-[**Mapping EPDs to Objects**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Mapping-EPDs-to-Objects)    
+[**Material Templates**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Material-Templates)    
 [**Compile your LCA**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Compile-your-Life-Cycle-Assessment)  
 [**Evaluation Methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods)  
 [**Extension Methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Extension-Methods)  
