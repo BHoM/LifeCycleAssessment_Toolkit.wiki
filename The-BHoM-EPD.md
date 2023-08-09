@@ -1,8 +1,8 @@
 # The Environmental Product Declaration
 
-The LifeCycleAssessment_Toolkit functions primarily as a suite of evaluation methods that work with Environmental Product Declarations (EPDs) - which are the building blocks of any LCA. We've already taken a look at the dataset and how to create one. And you may have even skipped ahead to see [how to map EPDs to your BHoM objects](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Mapping-EPDs-to-Objects). In this section, let's make the connection between datasets and EPDs. When you create a dataset node or container, you are actually accessing Environmental Product Declarations that have been saved within the BHoM as materials that can be applied to BHoM objects. 
+The LifeCycleAssessment_Toolkit functions primarily as a suite of evaluation methods that work with Environmental Product Declarations (EPDs). An EPD is an independently verified and registered document that communicates transparent and comparable information about the life-cycle environmental impact of products in a credible way. In this section, we will make the connection between EPDs and Datasets. When you create a dataset node or container for EC3 or Boverket, you are actually accessing Environmental Product Declarations that have been saved within the BHoM as materials that can be applied to BHoM objects. 
 
-In this section, we will look first at the creation of an EPD, all of the needed components, as well as some additional fragments that can be used to add even more specificity to your EPDs. This is primarily to help get you more comfortable with the EPD's object schema, but we also encourage you to create your own EPD datasets and share them with everyone! 
+In this section, we will look first at the creation of an EPD, all of the needed components, as well as some additional fragments that can be used to add even more specificity to your EPDs. This is primarily to help get you more comfortable with the EPD's object schema, but we also encourage you to create your own EPD datasets and share them with the wider community.
 
 ## Create a New EPD    
 
