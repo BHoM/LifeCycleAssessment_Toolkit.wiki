@@ -12,10 +12,6 @@
 [**EPD Datasets**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Accessing-Datasets)  
 [**Material Templates**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Material-Templates)    
 [**Evaluation Methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods)  
-[**Extension Methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Extension-Methods)  
-[**LCA Database and Baselines**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Database-creation-and-baseline-studies)  
-[**Glossary of Terms**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Glossary-of-Terms)   
-[**Descriptions of all methods**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/LifeCycleAssessment-Methods)
 
 - _LifeCycleAssessment oM_:    
 [**Introduction**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment_oM)    
