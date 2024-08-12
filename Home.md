@@ -5,15 +5,14 @@ LCA is a modelling methodology used to quantify carbon emissions (Embodied & Ope
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/LCA_Processes.png)
 
 _Assessment Scope_<br />
-The assessment scope should describe which building elements and life cycle stages are included in the study.<br />
-_//Diagram Whole Life Carbon BS EN 15978 Modular Reporting Structure_
+The assessment scope should describe which building elements and life cycle stages are included in the study. 
 
 _Environmental Product Declaration (EPD)_<br />
 An EPD is a third-party verified document typically prepared by a manufacturer which contains data about the impact of a product or process. Most EPDs only cover the cradle-to-gate stages material extraction [A1], transportation to plant [A2], and manufacturing [A3] because these are the stages within the manufacturer's purview. There is a lack of data on embodied carbon impacts for the maintenance [B2], repair [B3], refurbishment [B4-B5] and end-of-life [C1-C4] stages, and usually these impacts are estimated by using datasets beyond EPDs.
 
 **FAQ**<br />
 _What units are used for embodied carbon?_<br />
-Embodied carbon is used as shorthand for Global Warming Potential (GWP). GWP is measured in carbon dioxide equivalents (kgCO2e). This unit converts all emissions that contribute to global warming, such as CH4, into CO2e by multiplying by their relative strength in producing warming. 
+Embodied carbon is used as shorthand for Global Warming Potential (GWP) or Climate Change Total. Climate Change Total is measured in carbon dioxide equivalents (kgCO2e). This unit converts all emissions that contribute to global warming, such as CH4, into CO2e by multiplying by their relative strength in producing warming. 
 
 _What is this LCA good for?_<br />
 LCA is valuable to inform early design decisions which aim to minimise the building’s whole life carbon impacts. A further assessment should be undertaken at practical completion, which should measure the as-built outcome, in place of modelled assumptions. LCA is most useful for _relative_, rather than _absolute_, comparisons. Ideally the analysis can be used for comparing design options, making material selections, and setting design priorities.
