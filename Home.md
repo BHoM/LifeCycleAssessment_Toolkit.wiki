@@ -1,5 +1,4 @@
-### Welcome to the LifeCycleAssessment_Toolkit wiki!<br />
-_This page will provide an overview of LCA concepts._
+### Welcome to the LifeCycleAssessment_Toolkit Wiki!<br />
 
 **Life Cycle Assessment (LCA)**<br />
 LCA is a modelling methodology used to quantify carbon emissions (Embodied & Operational) and other environmental impacts of a product or process through specific life cycle stages using biophysical indicators such as Global Warming Potential, Eutrophication Potential, Ozone Depletion Potential, Smog Formation Potential, Acidification Potential, etc. 
