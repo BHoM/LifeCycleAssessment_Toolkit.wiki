@@ -10,7 +10,7 @@ The LifeCycleAssessment_Toolkit is best understood through a workflow diagram de
 
 ## **Processes**
 
-**Material Template:** The Material Template is typically an Excel sheet where you are able to assemble a series of BHoM materials that consist of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could be assigned in Revit, or they can be assigned directly within your BHoM workflow.
+**Material Template:** [The Material Template](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Material-Templates) is typically an Excel sheet where you are able to assemble a series of BHoM materials that consist of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could be assigned in Revit, or they can be assigned directly within your BHoM workflow.
 
 ## **Outputs**
 
