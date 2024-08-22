@@ -2,7 +2,7 @@
 
 
 ## Environmental Results Method
-This is a Query engine method, that will allow you to evaluate the Embodied Carbon of individual elements in your model. You will need to provide (at a minimum) the following 3 inputs:
+This is a Query engine method that will allow you to evaluate the Environmental Metrics of individual elements in your model. You will need to provide (at a minimum) the following 3 inputs:
 * **ElementM:** Your objects (Structural Floors, Mechanical Ducts), these may come from Revit/Rhino
 * **TemplateMaterials:** This is your [MaterialTemplate](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Material-Templates) which contains your associated object Material Names, with their densities and their associated Environmental Product Declarations. This is where the magic happens in the method - connecting all objects with all of their environmental data (normally very time intensive for LCA practitioners!) 
 * **MetricFilter:** You will use the EnvironmentalMetric enum (dropdown) object here to select which environmental metric you would like to evaluate, most of the time it's ClimateChangeTotal (embodied carbon), however you have many other options, whether they fully evaluate is dependent on the data available in the chosen Environmental Product Declarations.
