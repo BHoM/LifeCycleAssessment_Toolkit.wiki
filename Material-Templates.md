@@ -2,12 +2,23 @@
 
 The Material Template is typically an Excel sheet where you assemble a series of `BHoM Material Objects` that consist of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could be assigned in Revit, or they can be assigned directly within your BHoM workflow.
 
-### Material Names
-Before you start your Excel workbook, you'll want to query the objects you want to evaluate for their Material names using this handy Query Engine method called 'ElementMaterialNames':
+### Material Name
+Before you start your Excel workbook, you'll want to query the objects you want to evaluate for their Material names using this handy Query Engine method called 'ElementMaterialNames'. Then in your Excel workbook you can add those names to Column A via copy/paste (we won't want any spelling mistakes here!) 
 
 ![image](https://github.com/user-attachments/assets/1f6bc4f5-9070-4c6b-a80a-ba612fdf83be)
 
-Then in your Excel workbook you can add those names to Column A via copy/paste (we won't want any spelling mistakes here!) 
+### Density
+The mass per unit volume, in kg/m3 (BHoM is always in SI!), place this in your next column in Excel.
+
+### Environmental Product Declaration
+This is where you get to select from the many [Environmental Product Declaration Datasets](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Accessing-Datasets) in BHoM, using the Excel CreateData dropdown, where you'll go to LifeCycleAssessment and your dataset of choice.
+
+![image](https://github.com/user-attachments/assets/88a64fea-9590-4bf4-9c54-5fe8a38b782f)
+
+### Material Object
+Then you get to assemble your Material object, first you select the object itself either by using (Ctrl+Shift+B) and searching for Material (the one with the Density, Properties and Name) or by searching in the menu:
+
+![image](https://github.com/user-attachments/assets/8fd195cd-80a1-447b-b950-1123376a9b1d)
 
 
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/d28bb9fb-677c-4f53-88d4-c2cb7446e641)
