@@ -9,6 +9,13 @@ This is a Query engine method that will allow you to evaluate the Environmental 
 
 ![image](https://github.com/user-attachments/assets/48fcd935-1b64-4ee4-b65c-256a7e084309)
 
+## QA Your Material Names and Your Material Template
+As a matter of workflow hygiene, it's a good idea to check that your Element Material Names match the names of the Materials in your MaterialTemplate (in addition to also reviewing your densities (in kg/m3!) and that you've chosen appropriate EPDs.) You can do this by using the following components:
+
+* **ElementMaterialNames** this is a Query method that allows you to look at the names of the materials in your objects, copying these into your material template is actually a great initial step.
+* **GetProperty** this simple method from the Material Template JSON will allow you to see the MaterialTemplate materials being pulled, these names should match the above object Material Names _exactly_, if there are any spelling errors or missing materials, the EnviornmentalResults method will throw errors.
+
+![image](https://github.com/user-attachments/assets/9fcb157f-385f-4dac-a3d5-5c39ea735924)
 
 
 By using an 'Explode' component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). You may also use the 'TotalMaterialBreakdown' Query Engine Method to view your results.
