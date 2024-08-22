@@ -15,18 +15,6 @@ _We are always excited to add more datasets to the toolkit so if the dataset you
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/c841a37d-0f9e-4210-a2f3-22320105e340)
 
 
-## Quartz Database
-
-**Quartz** Project has created Common Product LCA Data which includes Global Warming Potential, Ozone Depletion Potential, Primary Energy Demand, Acidification Potential, Eutrophication Potential, and Smog Formation Potential for cradle to gate (A1-A3) and end of life. We access this data in BHoM through a Dataset object, which has assimilated the data into an EnvironmentalProductDeclaration object.
-
-![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/DatasetsLCAQuartz.gif)  
-
-## The Inventory of Carbon and Energy Database
-
-**ICE** Database is an amalgam of product data from international sources that has been tailored for the UK. Its data is inclusive of embodied carbon figures for hundreds of products, categorised by their material categories: concrete, steel, glass, aluminum, etc. We access this data in BHoM through a Dataset object, which has assimilated the data into an EnvironmentalProductDeclaration object (embodied carbon can be found under the Global Warming Potential property).
-
-![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/DatasetsLCAICE.gif)  
-
 ## Carbon Query Database (EC3)
 
 ### Dynamic Datasets (Recommended)
