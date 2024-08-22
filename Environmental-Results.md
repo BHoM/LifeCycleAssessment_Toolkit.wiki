@@ -5,12 +5,13 @@
 This is a Query engine method, that will allow you to evaluate the Embodied Carbon of individual elements in your model. You will need to provide (at a minimum) the following 3 inputs:
 * ElementM: Your objects (Structural Floors, Mechanical Ducts), these may come from Revit/Rhino
 * TemplateMaterials: This is your [MaterialTemplate](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Material-Templates) which contains your associated object Material Names, with their densities and their associated Environmental Product Declarations. This is where the magic happens in the method - connecting all objects with all of their environmental data (normally very time intensive for LCA practitioners!) 
-* MetricFilter: 
+* MetricFilter: You will use the EnvironmentalMetric enum (dropdown) object here to select which environmental metric you would like to evaluate, most of the time it's ClimateChangeTotal (embodied carbon), however you have many other options, whether they fully evaluate is dependent on the data available in the chosen Environmental Product Declarations.
 
 ![image](https://github.com/user-attachments/assets/48fcd935-1b64-4ee4-b65c-256a7e084309)
 
 
-This is a Query Engine Method that allows you to input your elements/objects (Structural Columns, MEP Ducts) through the elementM input, your Material Template (materials by name mapped to their densities and EPDs) through the templateMaterials input, and the appropriate environmental metric (Climate Change Total aka Embodied Carbon) via the metricFilter input. By using an 'Explode' component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). You may also use the 'TotalMaterialBreakdown' Query Engine Method to view your results.
+
+By using an 'Explode' component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). You may also use the 'TotalMaterialBreakdown' Query Engine Method to view your results.
 
 and the appropriate environmental metric (Climate Change Total aka Embodied Carbon) via the metricFilter input. By using an 'Explode' component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). You may also use the 'TotalMaterialBreakdown' Query Engine Method to view your results.
 
