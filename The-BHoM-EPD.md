@@ -50,5 +50,3 @@ Additionally, you have the ability to add additional pertinent EPD information t
 Say you wanted to simply use a dataset that already existed and you wanted to explore the different property values. Here's an example of how you can look through the data on any LCA dataset object. 
 
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/80407224-ce49-474c-bcd9-b7a2bd6c5960)
-
-Now that you know the basics behind the creation of the EPD, you're ready to prepare your objects for evaluation by learning how to [map EPDs](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Mapping-EPDs-to-Objects). Then you can move forward to [evaluate your object's metrics](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Evaluate-EPD-Methods) or [compile your LCA](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Compile-your-Life-Cycle-Assessment). 
