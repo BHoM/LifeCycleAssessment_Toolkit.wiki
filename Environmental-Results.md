@@ -4,9 +4,10 @@
 ## Environmental Results Method
 This is a Query engine method, that will allow you to evaluate the Embodied Carbon of individual elements in your model. You will need to provide (at a minimum) the following 3 inputs:
 * ElementM: Your objects (Structural Floors, Mechanical Ducts), these may come from Revit/Rhino
-* TemplateMaterials
+* TemplateMaterials: This is your [MaterialTemplate](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Material-Templates) which contains your associated object Material Names, with their densities and their associated Environmental Product Declarations. This is where the magic happens in the method - connecting all objects with all of their environmental data (normally very time intensive for LCA practitioners!) 
+* MetricFilter: 
 
-![image](https://github.com/user-attachments/assets/601a7be6-3252-4214-9c7f-d0bc602b153d)
+![image](https://github.com/user-attachments/assets/48fcd935-1b64-4ee4-b65c-256a7e084309)
 
 
 This is a Query Engine Method that allows you to input your elements/objects (Structural Columns, MEP Ducts) through the elementM input, your Material Template (materials by name mapped to their densities and EPDs) through the templateMaterials input, and the appropriate environmental metric (Climate Change Total aka Embodied Carbon) via the metricFilter input. By using an 'Explode' component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). You may also use the 'TotalMaterialBreakdown' Query Engine Method to view your results.
