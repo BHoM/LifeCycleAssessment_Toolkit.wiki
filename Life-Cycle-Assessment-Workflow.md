@@ -6,7 +6,7 @@ The LifeCycleAssessment_Toolkit is best understood through a workflow diagram de
 
 **Objects:** These are typically building elements (structural columns, MEP ducts) created within a digital workspace (Revit, Rhino or Grasshopper), these objects can be from any model at any stage.
 
-**Environmental Product Declaration Datasets:** These are BHoM Datasets which are collections of Environmental Product Declarations that contain life-cycle environmental impact information related to your objects that come from various independently verified and registered documents and sources.
+**Environmental Product Declaration Datasets:** These are BHoM Datasets which are collections of Environmental Product Declarations that contain life-cycle environmental impact information (embodied carbon/global warming potential) related to your objects that come from various independently verified and registered documents and sources.
 
 ## **Processes**
 
