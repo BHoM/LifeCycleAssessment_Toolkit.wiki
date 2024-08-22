@@ -12,7 +12,3 @@
 [**EPD Datasets**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Accessing-Datasets)  
 [**Material Templates**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Material-Templates)    
 [**Environmental Results**](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Environmental-Results)
-
-- _LifeCycleAssessment oM_:    
-[**Introduction**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment_oM)    
-[**The EPD**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment-oM-:-The-EPD)  
