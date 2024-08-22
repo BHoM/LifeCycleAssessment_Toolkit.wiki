@@ -42,5 +42,3 @@ _We are always excited to add more datasets to the toolkit so if the dataset you
 _Please note this is provided for guidance purposes only as it is up to you, the user to determine the most relevant EPDs to use._
 
 ![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/LifeCycleAssessment_Toolkit/GIFs/DatasetsCQD.gif)  
-
-Next, let's take a closer look at the EPD object class structure to understand what these datasets actually consist of and how they can be used in our workflows. [The EPD]().
