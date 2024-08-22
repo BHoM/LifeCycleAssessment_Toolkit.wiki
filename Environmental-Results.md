@@ -1,4 +1,22 @@
-# LifeCycleAssessment_Toolkit EvaluateEPD Methods
+# LifeCycleAssessment_Toolkit Environmental Results
+
+
+Environmental Results Method
+
+This is a query method, that in general you will use with the following 3 inputs
+* ElementM: Your objects (Structural Floors, Mechanical Ducts)
+* TemplateMaterials: Th
+
+![image](https://github.com/user-attachments/assets/601a7be6-3252-4214-9c7f-d0bc602b153d)
+
+
+
+
+and the appropriate environmental metric (Climate Change Total aka Embodied Carbon) via the metricFilter input. By using an 'Explode' component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). You may also use the 'TotalMaterialBreakdown' Query Engine Method to view your results.
+
+
+
+
 
 The LifeCycleAssessment_Toolkit is currently able to evaluate objects based on assigned MaterialFragment data through the following methods: 
 * Evaluate EPD per Object
