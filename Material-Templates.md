@@ -2,7 +2,7 @@
 
 The Material Template is typically an Excel sheet where you assemble a series of `BHoM Material Objects` that consist of a Density, an Environmental Product Declaration (an entry from a Dataset), and a MaterialName. The material name should match the object's material name or names - depending on the number of layers (think of a layered wall or floor assembly). These material names could be assigned in Revit, or they can be assigned directly within your BHoM workflow.
 
-##Material Names:
+## Material Names
 Before you start your Excel workbook, you'll want to query the objects you want to evaluate for their Material names using this handy Query Engine method called 'ElementMaterialNames':
 
 ![image](https://github.com/user-attachments/assets/1f6bc4f5-9070-4c6b-a80a-ba612fdf83be)
