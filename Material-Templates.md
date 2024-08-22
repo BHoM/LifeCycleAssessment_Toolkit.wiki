@@ -36,7 +36,8 @@ The final assembled MaterialTemplate should look something like the below when c
 
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/d28bb9fb-677c-4f53-88d4-c2cb7446e641)
 
-You can imagine the way these materials would be assembled in Grasshopper, see an example here:
+Once you're back in Grasshopper working with LCA Toolkit (see the [Environmental Results Section](https://github.com/BHoM/LifeCycleAssessment_Toolkit/wiki/Environmental-Results) you'll want to _Pull_ your MaterialTemplate, you can do so with the FileAdapter (even more simply than with the Push!) Welcome to the wonderful world of interoperability.
 
-![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/76a9db40-c012-4428-9d39-436a83a5bb88)
+![image](https://github.com/user-attachments/assets/246603ac-b239-493d-8f8b-5c07fcc99e66)
+
 
