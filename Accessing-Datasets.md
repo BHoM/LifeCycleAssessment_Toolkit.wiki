@@ -14,9 +14,6 @@ _We are always excited to add more datasets to the toolkit so if the dataset you
 
 ![image](https://github.com/BHoM/LifeCycleAssessment_Toolkit/assets/34316256/c841a37d-0f9e-4210-a2f3-22320105e340)
 
-
-## Carbon Query Database (EC3)
-
 ### Dynamic Datasets (Recommended)
 **Carbon Query Database** is a database of Environmental Product Declarations produced on both a category/sector basis and by manufacturers for stages A1-A3 for embodied carbon (GWP). We access this data in BHoM through our Carbon Query Database Adapter, which allows you to search all of the EPDs within EC3 either by the "NameLike" input, the "PlantName" input, or by its individual ID (which you can find at the end of your URL when searching through EC3). This "Pull" will produce EnvironmentalProductDeclaration objects. For more specific information, please visit the [CarbonQueryDatabase_Toolkit.](https://github.com/BHoM/CarbonQueryDatabase_Toolkit/wiki)
 
