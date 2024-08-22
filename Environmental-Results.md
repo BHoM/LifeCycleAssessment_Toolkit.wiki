@@ -17,12 +17,23 @@ As a matter of workflow hygiene, it's a good idea to check that your Element Mat
 
 ![image](https://github.com/user-attachments/assets/9fcb157f-385f-4dac-a3d5-5c39ea735924)
 
+## Viewing Your Results
+By using an **'Explode'** component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). 
 
-By using an 'Explode' component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). You may also use the 'TotalMaterialBreakdown' Query Engine Method to view your results.
+![image](https://github.com/user-attachments/assets/d790ec1a-cd36-4497-84d6-ff0f220217f4)
 
-and the appropriate environmental metric (Climate Change Total aka Embodied Carbon) via the metricFilter input. By using an 'Explode' component you can see the A-D results broken down (generally stored in A1-A3 for most generic EPDs). You may also use the 'TotalMaterialBreakdown' Query Engine Method to view your results.
+You may also use the **'TotalMaterialBreakdown'** Query Engine Method to view your results, which is a unique way of viewing the impact of certain material choices across your model, this will allow you to see:
+* MaterialName
+* The Associated Environmental Product Declaration name
+* The Total A1-A3 ClimateChangeTotal (in this case) for that particular material
 
+![image](https://github.com/user-attachments/assets/3f0469af-8120-4145-b916-100d1182eb07)
 
+You can visualise your results in Rhino through the 'DisplayObjectResult' query engine method this allows you to see your results on an object by object basis through a chosen gradient scheme.
+
+![image](https://github.com/user-attachments/assets/6627273d-ca1f-46de-8108-3c1767bed9d6)
+
+![image](https://github.com/user-attachments/assets/91448792-26d1-4213-8288-2339f321f211)
 
 
 
