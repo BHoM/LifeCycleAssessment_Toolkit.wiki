@@ -1,4 +1,4 @@
-# LifeCycleAssessment_Toolkit Gathering and Viewing Your Results
+# LifeCycleAssessment_Toolkit Calculating and Viewing Your Results
 
 
 ## Environmental Results Method
